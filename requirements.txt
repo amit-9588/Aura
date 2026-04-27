@@ -1,0 +1,14 @@
+# ⚠️  Requires Python 3.11 — MediaPipe does NOT support Python 3.12+
+# Install: python3.11 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+pyautogui==0.9.54
+numpy==1.26.4
+screen-brightness-control>=0.22.1
+pytest>=9.0.0
+PyQt6>=6.6.0
+
+# Windows only (optional — volume control):
+# pycaw>=20181226
+# comtypes>=1.2.0

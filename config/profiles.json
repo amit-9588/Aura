@@ -1,0 +1,51 @@
+{
+    "global": {
+        "mouse_move": "mouse_move",
+        "left_click": "left_click",
+        "right_click": "right_click",
+        "double_click": "double_click",
+        "scroll_up": "scroll_up",
+        "scroll_down": "scroll_down",
+        "tab_left": "tab_left",
+        "tab_right": "tab_right",
+        "go_back": "go_back",
+        "go_forward": "go_forward",
+        "zoom_in": "zoom_in",
+        "zoom_out": "zoom_out",
+        "pan_up": "pan_up",
+        "pan_down": "pan_down",
+        "pan_left": "pan_left",
+        "pan_right": "pan_right",
+        "fullscreen": "fullscreen",
+        "play_pause": "play_pause",
+        "volume_up": "volume_up",
+        "volume_down": "volume_down",
+        "skip_forward": "skip_forward",
+        "skip_backward": "skip_backward",
+        "mute": "mute",
+        "volume_max": "volume_max",
+        "volume_min": "volume_min",
+        "screenshot": "screenshot",
+        "confirm": "confirm",
+        "lock_screen": "lock_screen",
+        "spotlight": "spotlight",
+        "voice_assistant": "voice_assistant",
+        "brightness_ctrl": "brightness_ctrl",
+        "toggle_mode": "toggle_mode",
+        "wrist_flick_up": "wrist_flick_up",
+        "two_hand_clap": "two_hand_clap",
+        "rotate_cw": "rotate_cw",
+        "rotate_ccw": "rotate_ccw",
+        "toggle_draw_mode": "toggle_draw_mode"
+    },
+    "Spotify": {
+        "tab_right": "skip_forward",
+        "tab_left": "skip_backward",
+        "scroll_up": "volume_up",
+        "scroll_down": "volume_down"
+    },
+    "Google Chrome": {
+        "skip_forward": "tab_right",
+        "skip_backward": "tab_left"
+    }
+}
